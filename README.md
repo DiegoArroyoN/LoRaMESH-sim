@@ -1,5 +1,9 @@
 # LoRaMESH-sim (wire v2)
 
+> **Repositorio archivado.** Esta es una versión antigua del simulador y no tiene los arreglos posteriores. La versión vigente es [dv-cl-loramesh](https://github.com/DiegoArroyoN/dv-cl-loramesh) (usar la etiqueta `v1.2` o una posterior).
+>
+> **Archived repository.** This is an old version of the simulator without later fixes. Please use [dv-cl-loramesh](https://github.com/DiegoArroyoN/dv-cl-loramesh) instead (tag `v1.2` or later).
+
 Simulador LoRa Mesh sobre ns-3 para campañas DV, CSMA/CAD, duty-cycle y análisis E2E.
 
 ## Qué contiene este repositorio
